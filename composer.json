@@ -1,0 +1,57 @@
+{
+    "name": "hitechcloud/pdp-laravel",
+    "description": "Laravel integration for the HiTechCloud PDP Suite — Consent API SDK",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["hitechcloud", "pdp", "laravel", "sdk"],
+    "homepage": "https://developers.hitechcloud.vn/sdk",
+    "authors": [
+        {"name": "HiTechCloud", "email": "support@hitechcloud.vn"}
+    ],
+    "support": {
+        "issues": "https://github.com/hitechcloudvn/hitechcloud-pdp-laravel/issues",
+        "source": "https://github.com/hitechcloudvn/hitechcloud-pdp-laravel",
+        "docs": "https://developers.hitechcloud.vn/sdk"
+    },
+    "repositories": [
+        {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-pdp-sdk"},
+        {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-laravel-core"}
+    ],
+    "require": {
+        "php": "^8.2",
+        "hitechcloud/pdp-sdk": "^0.1",
+        "hitechcloud/laravel-core": "^0.1",
+        "illuminate/console": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/http": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/support": "^10.0 || ^11.0 || ^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0 || ^9.0 || ^10.0",
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "HiTechCloud\\Laravel\\Pdp\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "HiTechCloud\\Laravel\\Pdp\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "HiTechCloud\\Laravel\\Pdp\\PdpServiceProvider"
+            ],
+            "aliases": {
+                "HiTechCloudPdp": "HiTechCloud\\Laravel\\Pdp\\Facades\\Pdp"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
